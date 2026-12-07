@@ -144,6 +144,15 @@ h2 { font-size: clamp(26px, 4.6vw, 40px); font-weight: 900; }
 .refs a:hover { color: var(--teal-soft); }
 .keys-head em { font-style: normal; color: var(--orange); }
 
+.gaps { margin-top: 48px; }
+.gaps h3 { font-size: 24px; color: var(--teal); }
+.gaps-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+.gaps-list li { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border-radius: 12px; background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255, 255, 255, 0.08); }
+.gaps-list b { display: block; font-size: 18px; }
+.gaps-list span:not(.num) { font-size: 15px; color: var(--muted); }
+.num.num-muted { background: rgba(255, 255, 255, 0.14); color: var(--ink); }
+.gaps-answer { margin-top: 16px; font-weight: 700; font-size: 18px; color: var(--orange); }
+
 .keys { margin-top: 44px; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
 .keys-head { font-weight: 700; font-size: 18px; }
 .keys-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
@@ -184,6 +193,10 @@ h2 { font-size: clamp(26px, 4.6vw, 40px); font-weight: 900; }
   margin-top: 32px; text-align: center; font-weight: 900; font-size: clamp(18px, 3vw, 24px);
   background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px;
 }
+
+.bands { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 32px; }
+.bands .band { margin-top: 0; display: grid; place-items: center; }
+.band-accent { background: var(--orange); border-color: var(--orange); color: #fff; }
 
 /* Mechanism */
 .loop { display: grid; gap: 14px; margin-top: 32px; position: relative; }
@@ -275,7 +288,7 @@ h2 { font-size: clamp(26px, 4.6vw, 40px); font-weight: 900; }
   .section { padding: 56px 0; }
   .pillars { grid-template-columns: 1fr; gap: 10px; }
   .pillar { display: flex; flex-direction: column; padding: 14px; }
-  .badges, .keys-list, .modes, .cards4 { grid-template-columns: 1fr; }
+  .badges, .keys-list, .gaps-list, .bands, .modes, .cards4 { grid-template-columns: 1fr; }
   .anatomy { grid-template-columns: 1fr; }
   .anatomy img { aspect-ratio: 3 / 2; }
   .wide-photo img { aspect-ratio: 4 / 3; object-position: 62% 40%; }
